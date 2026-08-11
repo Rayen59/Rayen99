@@ -1,0 +1,6 @@
+{
+  "name": "Wavegram",
+  "description": "Wavegram messaging app with sub-100ms real-time messaging, video calls, people directory, and group channels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
